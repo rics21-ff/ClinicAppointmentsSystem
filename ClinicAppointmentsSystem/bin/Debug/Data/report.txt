@@ -1,0 +1,15 @@
+ACTIVE APPOINTMENTS REPORT
+Generated: 26/05/2026 1:34:26 pm
+----------------------------------
+Record ID: APP-639153986557703591
+Patient: JOSHUA
+Doctor: HARVEY
+Date: 12/21/2027
+Reason: Basta
+----------------------------------
+Record ID: APP-639153989606125420
+Patient: FRANCIS
+Doctor: LERIO
+Date: 09/26/2026
+Reason: NALIGSAN
+----------------------------------

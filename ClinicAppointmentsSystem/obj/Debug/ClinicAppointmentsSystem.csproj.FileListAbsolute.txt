@@ -1,0 +1,6 @@
+D:\ClinicAppointmentsSystem\ClinicAppointmentsSystem\bin\Debug\ClinicAppointmentsSystem.exe.config
+D:\ClinicAppointmentsSystem\ClinicAppointmentsSystem\bin\Debug\ClinicAppointmentsSystem.exe
+D:\ClinicAppointmentsSystem\ClinicAppointmentsSystem\bin\Debug\ClinicAppointmentsSystem.pdb
+D:\ClinicAppointmentsSystem\ClinicAppointmentsSystem\obj\Debug\ClinicAppointmentsSystem.csprojResolveAssemblyReference.cache
+D:\ClinicAppointmentsSystem\ClinicAppointmentsSystem\obj\Debug\ClinicAppointmentsSystem.exe
+D:\ClinicAppointmentsSystem\ClinicAppointmentsSystem\obj\Debug\ClinicAppointmentsSystem.pdb
